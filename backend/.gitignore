@@ -1,0 +1,61 @@
+# =========================
+# Binaries / Executables
+# =========================
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.out
+
+# If you have a specific binary name, add it here
+# e.g. acaradigital-backend
+
+# =========================
+# Test Output
+# =========================
+*.test
+*.test.exe
+coverage.out
+coverage.html
+*.prof
+
+# =========================
+# Vendor (if not committing deps)
+# =========================
+# vendor/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Misc
+# =========================
+*.log
+tmp/
+*.tmp
+__debug_bin*

@@ -1,0 +1,1002 @@
+/* ═══════════════════════════════════════════════════════════
+   WEDDING TEMPLATES — Global Shared Styles
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap');
+
+/* ── Shared Section Styles ── */
+.wedding-template {
+    width: 100%;
+    overflow-x: hidden;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.wedding-template * {
+    box-sizing: border-box;
+}
+
+/* ── Couple Profile Section (shared) ── */
+.couple-profile-section {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.couple-profile-section h2 {
+    margin-bottom: 0.5rem;
+}
+
+.couple-profile-section .couple-subtitle {
+    opacity: 0.7;
+    margin-bottom: 3rem;
+    font-size: 1rem;
+}
+
+.couple-profile-cards {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 2rem;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.couple-card {
+    flex: 1;
+    min-width: 250px;
+    max-width: 380px;
+    text-align: center;
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.couple-card:hover {
+    transform: translateY(-4px);
+}
+
+.couple-card .photo-frame {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.couple-card:hover .photo-frame {
+    transform: scale(1.05);
+}
+
+.couple-card .name {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.couple-card .desc {
+    font-size: 0.95rem;
+    opacity: 0.75;
+    line-height: 1.5;
+}
+
+.couple-card .parents {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+    opacity: 0.6;
+    line-height: 1.6;
+}
+
+.couple-ampersand {
+    font-size: 3rem;
+    font-weight: 300;
+    opacity: 0.3;
+    display: flex;
+    align-items: center;
+    padding-top: 4rem;
+}
+
+/* ── Countdown Section (shared) ── */
+.countdown-section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.countdown-section h2 {
+    margin-bottom: 0.5rem;
+}
+
+.countdown-section .countdown-subtitle {
+    opacity: 0.6;
+    margin-bottom: 2.5rem;
+    font-size: 0.95rem;
+}
+
+.countdown-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.countdown-item {
+    min-width: 100px;
+    padding: 1.5rem 1rem;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.countdown-item:hover {
+    transform: translateY(-3px);
+}
+
+.countdown-item .number {
+    font-size: 2.8rem;
+    font-weight: 700;
+    line-height: 1;
+    display: block;
+}
+
+.countdown-item .label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0.5rem;
+    display: block;
+    opacity: 0.7;
+}
+
+/* ── Venue Section (shared) ── */
+.venue-section {
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.venue-section h2 {
+    margin-bottom: 0.5rem;
+}
+
+.venue-section .venue-subtitle {
+    opacity: 0.6;
+    margin-bottom: 2.5rem;
+    font-size: 0.95rem;
+}
+
+.venue-content {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 2.5rem;
+    border-radius: 16px;
+}
+
+.venue-content .venue-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.venue-content .venue-name {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.venue-content .venue-address {
+    font-size: 1rem;
+    opacity: 0.7;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.venue-content .venue-map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.venue-content .venue-map-link:hover {
+    transform: translateY(-2px);
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   THEME 1: ELEGANT WEDDING
+   Color Palette: Burgundy (#2d1b2e), Gold (#d4af37),
+                  Cream (#faf6f0), Dark (#1a1218)
+   Font: Playfair Display
+   ═══════════════════════════════════════════════════════════ */
+
+.theme-elegant {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    color: #2d1b2e;
+    background: #faf6f0;
+}
+
+/* Hero */
+.theme-elegant .hero-section {
+    background: linear-gradient(135deg, #2d1b2e 0%, #4a2c4d 50%, #2d1b2e 100%);
+    color: #faf6f0;
+    padding: 6rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-elegant .hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.theme-elegant .hero-section::after {
+    content: '✦';
+    position: absolute;
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.5rem;
+    color: #d4af37;
+    opacity: 0.6;
+}
+
+.theme-elegant .hero-section h1 {
+    font-size: 3.5rem;
+    font-weight: 500;
+    margin: 0;
+    position: relative;
+    letter-spacing: 1px;
+}
+
+.theme-elegant .hero-section .hero-subtitle {
+    font-size: 1.1rem;
+    font-style: italic;
+    color: #d4af37;
+    margin-top: 1rem;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.theme-elegant .hero-section .hero-ornament {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 1.5rem auto 0;
+}
+
+/* Couple Profile – Elegant */
+.theme-elegant .couple-profile-section {
+    background: #faf6f0;
+}
+
+.theme-elegant .couple-profile-section h2 {
+    font-size: 2.2rem;
+    color: #2d1b2e;
+    font-weight: 500;
+}
+
+.theme-elegant .couple-card {
+    background: linear-gradient(145deg, #fff 0%, #faf6f0 100%);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 4px 20px rgba(45, 27, 46, 0.08);
+}
+
+.theme-elegant .couple-card:hover {
+    box-shadow: 0 8px 32px rgba(212, 175, 55, 0.15);
+}
+
+.theme-elegant .couple-card .photo-frame {
+    background: linear-gradient(135deg, #d4af37 0%, #b8941f 100%);
+    color: #faf6f0;
+    border: 3px solid #d4af37;
+}
+
+.theme-elegant .couple-card .name {
+    color: #2d1b2e;
+    font-family: 'Playfair Display', serif;
+}
+
+.theme-elegant .couple-card .desc {
+    color: #5a4258;
+}
+
+.theme-elegant .couple-ampersand {
+    color: #d4af37;
+    font-family: 'Playfair Display', serif;
+}
+
+/* Countdown – Elegant */
+.theme-elegant .countdown-section {
+    background: linear-gradient(180deg, #faf6f0, #f0e8dc);
+}
+
+.theme-elegant .countdown-section h2 {
+    color: #2d1b2e;
+    font-size: 2rem;
+}
+
+.theme-elegant .countdown-item {
+    background: linear-gradient(145deg, #2d1b2e, #4a2c4d);
+    color: #faf6f0;
+    box-shadow: 0 4px 15px rgba(45, 27, 46, 0.2);
+}
+
+.theme-elegant .countdown-item .number {
+    color: #d4af37;
+}
+
+.theme-elegant .countdown-item .label {
+    color: rgba(250, 246, 240, 0.7);
+}
+
+/* Venue – Elegant */
+.theme-elegant .venue-section {
+    background: #faf6f0;
+}
+
+.theme-elegant .venue-section h2 {
+    color: #2d1b2e;
+    font-size: 2rem;
+}
+
+.theme-elegant .venue-content {
+    background: #fff;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    box-shadow: 0 4px 20px rgba(45, 27, 46, 0.06);
+}
+
+.theme-elegant .venue-content .venue-name {
+    color: #2d1b2e;
+    font-family: 'Playfair Display', serif;
+}
+
+.theme-elegant .venue-content .venue-address {
+    color: #5a4258;
+}
+
+.theme-elegant .venue-content .venue-map-link {
+    background: linear-gradient(135deg, #d4af37, #b8941f);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.theme-elegant .venue-content .venue-map-link:hover {
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+}
+
+/* Details – Elegant */
+.theme-elegant .details-section {
+    background: linear-gradient(180deg, #f0e8dc, #faf6f0);
+    padding: 4rem 2rem;
+    text-align: center;
+    border-top: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.theme-elegant .details-section p {
+    font-size: 1.15rem;
+    color: #2d1b2e;
+    margin: 0.5rem 0;
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   THEME 2: MINIMALIST WEDDING
+   Color Palette: Off-white (#f5f5f0), Charcoal (#1a1a1a),
+                  Warm Gray (#8a8a8a), Soft Beige (#e8e4df)
+   Font: Inter / Outfit
+   ═══════════════════════════════════════════════════════════ */
+
+.theme-minimalist {
+    font-family: 'Inter', 'Outfit', system-ui, sans-serif;
+    color: #1a1a1a;
+    background: #f5f5f0;
+}
+
+/* Hero Minimal */
+.theme-minimalist .hero-section {
+    background: #f5f5f0;
+    color: #1a1a1a;
+    padding: 8rem 2rem;
+    text-align: center;
+    position: relative;
+}
+
+.theme-minimalist .hero-section::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 1px;
+    background: #1a1a1a;
+    opacity: 0.2;
+}
+
+.theme-minimalist .hero-section h1 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.theme-minimalist .hero-section .hero-subtitle {
+    font-size: 1rem;
+    font-weight: 300;
+    color: #8a8a8a;
+    margin-top: 1.5rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.theme-minimalist .hero-section .hero-ornament {
+    width: 40px;
+    height: 1px;
+    background: #1a1a1a;
+    margin: 2rem auto 0;
+    opacity: 0.3;
+}
+
+/* Couple Profile – Minimalist */
+.theme-minimalist .couple-profile-section {
+    background: #fff;
+}
+
+.theme-minimalist .couple-profile-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 300;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #1a1a1a;
+}
+
+.theme-minimalist .couple-card {
+    background: #f5f5f0;
+    border: none;
+    box-shadow: none;
+}
+
+.theme-minimalist .couple-card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.theme-minimalist .couple-card .photo-frame {
+    background: #e8e4df;
+    color: #8a8a8a;
+    border: 1px solid #d0ccc7;
+}
+
+.theme-minimalist .couple-card .name {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #1a1a1a;
+}
+
+.theme-minimalist .couple-card .desc {
+    color: #8a8a8a;
+    font-weight: 300;
+}
+
+.theme-minimalist .couple-ampersand {
+    color: #d0ccc7;
+    font-family: 'Outfit', sans-serif;
+    font-weight: 200;
+}
+
+/* Countdown – Minimalist */
+.theme-minimalist .countdown-section {
+    background: #f5f5f0;
+}
+
+.theme-minimalist .countdown-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    color: #1a1a1a;
+}
+
+.theme-minimalist .countdown-item {
+    background: #fff;
+    border: 1px solid #e8e4df;
+    box-shadow: none;
+}
+
+.theme-minimalist .countdown-item .number {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    color: #1a1a1a;
+}
+
+.theme-minimalist .countdown-item .label {
+    color: #8a8a8a;
+    font-weight: 400;
+    letter-spacing: 3px;
+}
+
+/* Venue – Minimalist */
+.theme-minimalist .venue-section {
+    background: #fff;
+}
+
+.theme-minimalist .venue-section h2 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 1.6rem;
+    color: #1a1a1a;
+}
+
+.theme-minimalist .venue-content {
+    background: #f5f5f0;
+    border: 1px solid #e8e4df;
+    box-shadow: none;
+}
+
+.theme-minimalist .venue-content .venue-name {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #1a1a1a;
+}
+
+.theme-minimalist .venue-content .venue-address {
+    color: #8a8a8a;
+    font-weight: 300;
+}
+
+.theme-minimalist .venue-content .venue-map-link {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.theme-minimalist .venue-content .venue-map-link:hover {
+    background: #333;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Story – Minimalist */
+.theme-minimalist .story-section {
+    background: #f5f5f0;
+    padding: 5rem 2rem;
+    text-align: center;
+}
+
+.theme-minimalist .story-section h3 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 300;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 1.4rem;
+    color: #1a1a1a;
+    margin-bottom: 1.5rem;
+}
+
+.theme-minimalist .story-section p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #5a5a5a;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+.theme-minimalist .story-section .story-divider {
+    width: 40px;
+    height: 1px;
+    background: #1a1a1a;
+    margin: 0 auto 2rem;
+    opacity: 0.2;
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   THEME 3: FLORAL GARDEN
+   Color Palette: Sage (#5a7247), Blush (#e8c4b8),
+                  Cream (#f0ebe3), Deep Green (#3d4f34),
+                  Warm White (#faf8f5)
+   Font: Cormorant Garamond
+   ═══════════════════════════════════════════════════════════ */
+
+.theme-floral {
+    font-family: 'Cormorant Garamond', 'Georgia', serif;
+    color: #3d4f34;
+    background: #faf8f5;
+}
+
+/* Hero – Floral */
+.theme-floral .hero-section {
+    background: linear-gradient(180deg, #f0ebe3 0%, #e8dfd5 40%, #f0ebe3 100%);
+    color: #3d4f34;
+    padding: 6rem 2rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.theme-floral .hero-section::before {
+    content: '🌿';
+    position: absolute;
+    top: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2rem;
+    opacity: 0.5;
+}
+
+.theme-floral .hero-section::after {
+    content: '❀ ❀ ❀';
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1rem;
+    color: #e8c4b8;
+    letter-spacing: 1rem;
+    opacity: 0.6;
+}
+
+.theme-floral .hero-section h1 {
+    font-size: 3.2rem;
+    font-weight: 500;
+    margin: 0;
+    color: #3d4f34;
+    font-style: italic;
+}
+
+.theme-floral .hero-section .hero-subtitle {
+    font-size: 1.1rem;
+    color: #5a7247;
+    margin-top: 1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    font-style: italic;
+}
+
+.theme-floral .hero-section .hero-ornament {
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #e8c4b8, transparent);
+    margin: 1.5rem auto 0;
+}
+
+/* Couple Profile – Floral */
+.theme-floral .couple-profile-section {
+    background: #faf8f5;
+}
+
+.theme-floral .couple-profile-section h2 {
+    font-size: 2.2rem;
+    color: #3d4f34;
+    font-weight: 500;
+    font-style: italic;
+}
+
+.theme-floral .couple-card {
+    background: linear-gradient(145deg, #fff 0%, #faf8f5 100%);
+    border: 1px solid rgba(232, 196, 184, 0.3);
+    box-shadow: 0 4px 20px rgba(90, 114, 71, 0.06);
+}
+
+.theme-floral .couple-card:hover {
+    box-shadow: 0 8px 32px rgba(232, 196, 184, 0.25);
+}
+
+.theme-floral .couple-card .photo-frame {
+    background: linear-gradient(135deg, #e8c4b8 0%, #d4a898 100%);
+    color: #fff;
+    border: 3px solid #e8c4b8;
+}
+
+.theme-floral .couple-card .name {
+    color: #3d4f34;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+}
+
+.theme-floral .couple-card .desc {
+    color: #6a7a5e;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+}
+
+.theme-floral .couple-ampersand {
+    color: #e8c4b8;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+/* Countdown – Floral */
+.theme-floral .countdown-section {
+    background: linear-gradient(180deg, #faf8f5, #f0ebe3);
+}
+
+.theme-floral .countdown-section h2 {
+    color: #3d4f34;
+    font-size: 2rem;
+    font-style: italic;
+}
+
+.theme-floral .countdown-item {
+    background: linear-gradient(145deg, #5a7247, #3d4f34);
+    color: #faf8f5;
+    box-shadow: 0 4px 15px rgba(61, 79, 52, 0.2);
+}
+
+.theme-floral .countdown-item .number {
+    color: #e8c4b8;
+}
+
+.theme-floral .countdown-item .label {
+    color: rgba(250, 248, 245, 0.7);
+}
+
+/* Venue – Floral */
+.theme-floral .venue-section {
+    background: #faf8f5;
+}
+
+.theme-floral .venue-section h2 {
+    color: #3d4f34;
+    font-size: 2rem;
+    font-style: italic;
+}
+
+.theme-floral .venue-content {
+    background: #fff;
+    border: 1px solid rgba(232, 196, 184, 0.3);
+    box-shadow: 0 4px 20px rgba(90, 114, 71, 0.06);
+}
+
+.theme-floral .venue-content .venue-name {
+    color: #3d4f34;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+}
+
+.theme-floral .venue-content .venue-address {
+    color: #6a7a5e;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+}
+
+.theme-floral .venue-content .venue-map-link {
+    background: linear-gradient(135deg, #5a7247, #3d4f34);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(90, 114, 71, 0.25);
+}
+
+.theme-floral .venue-content .venue-map-link:hover {
+    box-shadow: 0 6px 20px rgba(90, 114, 71, 0.4);
+}
+
+/* Details – Floral */
+.theme-floral .details-section {
+    background: linear-gradient(180deg, #f0ebe3, #faf8f5);
+    padding: 4rem 2rem;
+    text-align: center;
+    border-top: 1px solid rgba(232, 196, 184, 0.2);
+}
+
+.theme-floral .details-section p {
+    font-size: 1.15rem;
+    color: #3d4f34;
+    margin: 0.5rem 0;
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   TEMPLATE SELECTION PAGE (Home)
+   ═══════════════════════════════════════════════════════════ */
+
+.templates-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #faf6f0 0%, #f0ebe3 50%, #f5f5f0 100%);
+    padding: 2rem;
+}
+
+.templates-page h1 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    font-weight: 500;
+    color: #2d1b2e;
+    margin-bottom: 0.5rem;
+}
+
+.templates-page .page-subtitle {
+    text-align: center;
+    color: #8a8a8a;
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    font-family: 'Inter', sans-serif;
+    font-weight: 300;
+}
+
+.templates-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 2.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.template-preview-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    position: relative;
+}
+
+.template-preview-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+}
+
+.template-preview-card .card-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.template-preview-card .card-body {
+    padding: 1.5rem 2rem 2rem;
+}
+
+.template-preview-card .card-tag {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+}
+
+.template-preview-card.elegant-card .card-tag {
+    background: rgba(212, 175, 55, 0.15);
+    color: #b8941f;
+}
+
+.template-preview-card.minimalist-card .card-tag {
+    background: rgba(26, 26, 26, 0.08);
+    color: #555;
+}
+
+.template-preview-card.floral-card .card-tag {
+    background: rgba(90, 114, 71, 0.12);
+    color: #5a7247;
+}
+
+.template-preview-card .card-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+}
+
+.template-preview-card .card-desc {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+    color: #8a8a8a;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.template-preview-card .card-btn {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: none;
+    text-align: center;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.template-preview-card.elegant-card .card-btn {
+    background: linear-gradient(135deg, #2d1b2e, #4a2c4d);
+    color: #d4af37;
+}
+
+.template-preview-card.elegant-card .card-btn:hover {
+    box-shadow: 0 4px 15px rgba(45, 27, 46, 0.3);
+}
+
+.template-preview-card.minimalist-card .card-btn {
+    background: #1a1a1a;
+    color: #fff;
+}
+
+.template-preview-card.minimalist-card .card-btn:hover {
+    background: #333;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.template-preview-card.floral-card .card-btn {
+    background: linear-gradient(135deg, #5a7247, #3d4f34);
+    color: #fff;
+}
+
+.template-preview-card.floral-card .card-btn:hover {
+    box-shadow: 0 4px 15px rgba(90, 114, 71, 0.3);
+}
+
+
+/* ═══════════════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+    .couple-profile-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .couple-ampersand {
+        padding-top: 0;
+        font-size: 2rem;
+    }
+
+    .countdown-grid {
+        gap: 1rem;
+    }
+
+    .countdown-item {
+        min-width: 75px;
+        padding: 1rem 0.75rem;
+    }
+
+    .countdown-item .number {
+        font-size: 2rem;
+    }
+
+    .theme-elegant .hero-section h1,
+    .theme-floral .hero-section h1 {
+        font-size: 2.2rem;
+    }
+
+    .theme-minimalist .hero-section h1 {
+        font-size: 2.2rem;
+        letter-spacing: 4px;
+    }
+
+    .templates-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .templates-page h1 {
+        font-size: 2rem;
+    }
+}
